@@ -1,0 +1,29 @@
+msgid ""
+msgstr "Project-Id-Version: cmr-dual-css 0.1.0\nContent-Type: text/plain; charset=UTF-8\nLanguage: es_ES\nPlural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Custom CSS"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "Recovery URL"
+msgstr ""
+
+msgid "Restore previous CSS on save"
+msgstr ""
+
+msgid "Saved."
+msgstr ""
+
+msgid "Use plain CSS without angle brackets."
+msgstr ""
+
+msgid "Website"
+msgstr ""
