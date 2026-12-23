@@ -1,4 +1,4 @@
-# CMR Dual CSS
+# Frontend & Backend CSS
 
 Manage public and dashboard CSS separately with preview and rollback.
 
@@ -8,7 +8,7 @@ Manage public and dashboard CSS separately with preview and rollback.
 
 Ajustes → CSS personalizado. Guarda y activa cada editor por separado. Para recuperar el panel, abre `/wp-admin/?cmr_safe=1`. La vista previa necesita que la web admita marcos del mismo origen.
 
-Instala el ZIP individual desde Plugins → Añadir plugin → Subir plugin. Para usar el código fuente, copia la carpeta del plugin en `wp-content/plugins/cmr-dual-css/`. No requiere compilación. Prueba primero en una web aislada.
+Instala el ZIP individual desde Plugins → Añadir plugin → Subir plugin. Para usar el código fuente, copia la carpeta del plugin en `wp-content/plugins/frontend-backend-css/`. No requiere compilación. Prueba primero en una web aislada.
 
 ## Usage and limitations
 
@@ -16,7 +16,7 @@ Settings > Custom CSS. Preview uses the home page or dashboard in an iframe. Res
 
 ## Distribución
 
-La versión 1.0.0 contiene el plugin y catálogos de español. El dominio de traducción es **cmr-dual-css**. El ZIP instalable debe tener una única carpeta raíz con ese nombre y excluir los archivos de desarrollo de .distignore. Conserva los archivos de licencia y las traducciones. Consulta [readme.txt](readme.txt) para los requisitos y el historial.
+La versión 1.0.0 contiene el plugin y catálogos de español. El dominio de traducción es **frontend-backend-css**. El ZIP instalable debe tener una única carpeta raíz con ese nombre y excluir los archivos de desarrollo de .distignore. Conserva los archivos de licencia y las traducciones. Consulta [readme.txt](readme.txt) para los requisitos y el historial.
 
 ## Verificación
 

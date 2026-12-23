@@ -1,4 +1,4 @@
-=== CMR Dual CSS ===
+=== Frontend & Backend CSS ===
 Contributors: carlosmr96
 Donate link: https://www.paypal.me/carlosmr96/5
 Tags: css, custom css, dashboard
